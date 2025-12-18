@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==== SweetAlert2 fix agar tampil di atas layout dashboard ==== */
+.swal2-container {
+  z-index: 99999 !important;
+  position: fixed !important;
+}
+
+/* ==== Default SweetAlert confirm button (fallback) ==== */
+.swal2-confirm:not(.swal-success-btn):not(.swal-error-btn) {
+  background-color: #3085d6 !important;
+  color: white !important;
+  border: none !important;
+  padding: 0.6rem 1.5rem !important;
+  border-radius: 0.375rem !important;
+  font-weight: 500 !important;
+}
+
+.swal2-confirm:not(.swal-success-btn):not(.swal-error-btn):hover {
+  background-color: #2563eb !important;
+}
+
+/* ==== SweetAlert custom styles ==== */
+.swal-success-btn {
+  background-color: #4f46e5 !important; /* indigo seperti tema kamu */
+  color: white !important;
+  border: none !important;
+  padding: 0.6rem 1.5rem !important;
+  border-radius: 0.375rem !important;
+  font-weight: 500 !important;
+}
+
+.swal-success-btn:hover {
+  background-color: #4338ca !important;
+}
+
+.swal-error-btn {
+  background-color: #ef4444 !important; /* merah untuk error */
+  color: white !important;
+  border: none !important;
+  padding: 0.6rem 1.5rem !important;
+  border-radius: 0.375rem !important;
+  font-weight: 500 !important;
+}
+
+.swal-error-btn:hover {
+  background-color: #dc2626 !important;
+}
+
+/* ==== SweetAlert cancel button ==== */
+.swal2-cancel {
+  background-color: #6b7280 !important; /* abu-abu muda */
+  color: white !important; /* abu gelap untuk teks */
+  border: none !important;
+  padding: 0.6rem 1.5rem !important;
+  border-radius: 0.375rem !important;
+  font-weight: 500 !important;
+}
+
+.swal2-cancel:hover {
+  background-color: #4b5563 !important; /* sedikit lebih gelap saat hover */
+}
+
+/* ==== SweetAlert warning button (untuk downgrade) ==== */
+.swal-warning-btn {
+  background-color: #ef4444 !important; /* merah untuk downgrade */
+  color: white !important;
+  border: none !important;
+  padding: 0.6rem 1.5rem !important;
+  border-radius: 0.375rem !important;
+  font-weight: 500 !important;
+}
+

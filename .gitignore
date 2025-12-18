@@ -1,0 +1,49 @@
+# ======================
+# GLOBAL ENV FILES
+# ======================
+.env
+.env.*
+!.env.example
+
+# ======================
+# PYTHON / DJANGO (BACKEND)
+# ======================
+__pycache__/
+*.py[cod]
+*.log
+
+venv/
+env/
+.venv/
+
+celerybeat-schedule*
+celerybeat-schedule.db
+celerybeat-schedule.dat
+celerybeat-schedule.dir
+
+media/
+staticfiles/
+
+# ======================
+# NODE / FRONTEND
+# ======================
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+frontend/.env
+frontend/.env.*
+
+# ======================
+# TESTING / COVERAGE
+# ======================
+.coverage
+htmlcov/
+
+# ======================
+# OS / EDITOR
+# ======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
